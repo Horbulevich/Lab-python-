@@ -1,0 +1,12 @@
+[
+    {
+        "text": "прибрати на столі",
+        "completed": false,
+        "deadline": "2026-12-01"
+    },
+    {
+        "text": "скласти книги",
+        "completed": false,
+        "deadline": "2026-12-03"
+    }
+]
